@@ -4,12 +4,15 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        boma: {
-          sand: '#D4A574',
-          earth: '#3D2914',
-          deep: '#0C0A09',
-          olive: '#4A5D23',
-          amber: '#F59E0B',
+        asal: {
+          sand: '#E8C39E',
+          ochre: '#C17F3E',
+          terracotta: '#A0522D',
+          drygrass: '#B8A06A',
+          sage: '#6B7F5A',
+          earth: '#2C1810',
+          deep: '#0F0C0A',
+          dusk: '#3E2723',
         }
       },
       fontFamily: {
